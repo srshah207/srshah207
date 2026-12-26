@@ -11,7 +11,7 @@ Lately that means Rust on the command line and a lot of tinkering with AI agents
 ## Featured project
 
 <a href="https://github.com/srshah207/hygiene">
-  <img src="assets/hygiene.svg" width="100%" alt="Terminal running hygiene --list. It lists cache groups with their sizes and a total of 4.21 GB reclaimable.">
+  <img src="https://raw.githubusercontent.com/srshah207/hygiene/main/assets/demo.svg" width="100%" alt="Sample output of hygiene --list: 17 cleanup items with their sizes and a total of 11.75 GB reclaimable.">
 </a>
 
 **[hygiene](https://github.com/srshah207/hygiene)** is a dev-machine cleaner for Windows + WSL, written in Rust.
