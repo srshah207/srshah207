@@ -22,11 +22,6 @@ Lately that means Rust on the command line and a lot of tinkering with AI agents
 
 [Get the latest release](https://github.com/srshah207/hygiene/releases/latest) · [Read the source](https://github.com/srshah207/hygiene)
 
-## Also here
-
-- **dora-sample-\*** — three small Python sample repos for trying out DORA metrics
-  ([api](https://github.com/srshah207/dora-sample-api), [web](https://github.com/srshah207/dora-sample-web), [service](https://github.com/srshah207/dora-sample-service)).
-
 ## Say hi
 
 <a href="https://www.linkedin.com/in/shubhamshah207/"><img src="https://img.shields.io/badge/LinkedIn-Shubham%20Shah-0A66C2?style=for-the-badge" alt="LinkedIn: Shubham Shah"></a>
